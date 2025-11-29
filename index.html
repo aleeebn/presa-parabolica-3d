@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Simulador Presa Parabólica – 3D</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- THREE.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- OrbitControls -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>Simulador 3D — Presa Parabólica</h1>
+</header>
+
+<div class="wrap">
+  <div id="rendererContainer"></div>
+
+  <div class="panel">
+    <div class="controls">
+      <div class="col">
+        <label>Altura del agua (H): <span id="h-val">20</span> m</label>
+        <input type="range" id="h" min="1" max="40" value="20">
+      </div>
+      <div class="col">
+        <label>Curvatura (R): <span id="r-val">15</span> m</label>
+        <input type="range" id="r" min="5" max="30" value="15">
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="btn-reset">Reiniciar</button>
+      <button id="btn-img">Descargar imagen</button>
+    </div>
+  </div>
+
+  <!-- Nueva sección de descripción -->
+  <div class="panel">
+    <h2>Descripción del Modelo</h2>
+    <p>
+      Este simulador muestra el volumen almacenado en una presa cuya forma interna sigue una parábola
+      del tipo <b>z = x² / R</b>. El nivel del agua está determinado por la altura H.
+      El volumen cambia automáticamente al modificar los parámetros.
+    </p>
+    <p>
+      <b>Autor:</b> Melonie Suarez y Alexandra Bernal Nájera<br>
+      <b>Materia:</b> Cálculo de Varias Variables<br>
+      <b>Docente:</b> Javier García Lara
+    </p>
+  </div>
+
+  <div class="footer">
+    <p>Proyecto académico — Cálculo de Varias Variables</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
